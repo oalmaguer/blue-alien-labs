@@ -94,15 +94,18 @@
     <p>
       Floor Is Acid: Area 51 displays optional rewarded video ads (such as watching a video for a
       free revive) powered by <strong>Unity LevelPlay (ironSource / Unity Ads)</strong>. To serve
-      ads, prevent fraud, and measure ad performance, Unity LevelPlay and its integrated ad network
-      partners may automatically collect certain device and technical information (such as device
-      model, operating system version, IP address, coarse location, app interaction events, and
-      advertising/app-set identifiers where permitted).
+      contextual ads, prevent fraud, and measure ad performance, Unity LevelPlay and its integrated
+      ad network partners may automatically collect certain device and technical information (such as
+      device model, operating system version, IP address, coarse/approximate location, app
+      interaction events, diagnostics, and non-advertising technical identifiers such as App Set ID
+      where permitted). All data transmitted by the advertising SDK is encrypted in transit (HTTPS).
     </p>
     <p>
       Because Floor Is Acid: Area 51 is designed for a mixed audience (including families and
       children), we configure Unity LevelPlay with child-directed / COPPA treatment enabled
-      (<code>SetCOPPA(true)</code>) to restrict personalized advertising and behavioral tracking.
+      (<code>SetCOPPA(true)</code>) to restrict personalized advertising and behavioral tracking,
+      and the Android app explicitly removes the Android Advertising ID
+      (<code>AD_ID</code>) permission.
     </p>
     <p>
       You can review the privacy practices of our advertising provider here:
@@ -115,9 +118,12 @@
     <h2>4. Device Permissions</h2>
     <ul>
       <li><strong>Internet (<code>INTERNET</code>):</strong> Used to load and display optional rewarded video ads.</li>
-      <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Declared for Android 13+ compatibility with the advertising SDK (subject to child-directed / COPPA restrictions).</li>
       <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used for optional haptic feedback during gameplay. You can turn vibration off at any time in the in-game Settings menu.</li>
     </ul>
+    <p>
+      The app does <strong>not</strong> request or use the Android Advertising ID permission
+      (<code>com.google.android.gms.permission.AD_ID</code>).
+    </p>
 
     <h2>5. Children's Privacy</h2>
     <p>
@@ -143,7 +149,6 @@
     <h2>8. Contact Us</h2>
     <p>
       If you have any questions about this Privacy Policy, please contact Blue Alien Labs at:<br />
-      <!-- TODO: Replace with your real Google Play developer support email before publishing -->
       <a href="mailto:almaguero95@gmail.com">almaguero95@gmail.com</a>
     </p>
   </main>
